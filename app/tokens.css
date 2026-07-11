@@ -1,0 +1,88 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-abyss-700: #2A2A34;
+  --primitive-color-abyss-800: #1C1C24;
+  --primitive-color-abyss-900: #121218;
+  --primitive-color-abyss-950: #09090C;
+  --primitive-color-linen-100: #F2EAD8;
+  --primitive-color-linen-300: #C7BCA3;
+  --primitive-color-linen-500: #857D6D;
+  --primitive-color-amber-300: #F0CE85;
+  --primitive-color-amber-500: #D6A43C;
+  --primitive-color-amber-700: #8C6A24;
+  --primitive-color-plum-300: #B27FA8;
+  --primitive-color-plum-500: #6B3564;
+  --primitive-color-plum-800: #2E1730;
+  --primitive-font-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --primitive-font-sans: var(--font-manrope), system-ui, sans-serif;
+  --primitive-font-mono: var(--font-jetbrains-mono), 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 1.1s;
+  --primitive-motion-duration-spotlight: 1.4s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-iris: cubic-bezier(0.22, 1, 0.36, 1);
+  --primitive-motion-ease-veil: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #09090C;
+  --foreground: #F2EAD8;
+  --card: #121218;
+  --card-foreground: #F2EAD8;
+  --popover: #121218;
+  --popover-foreground: #F2EAD8;
+  --primary: #D6A43C;
+  --primary-foreground: #09090C;
+  --secondary: #121218;
+  --secondary-foreground: #F2EAD8;
+  --muted: #121218;
+  --muted-foreground: #857D6D;
+  --accent: #1C1C24;
+  --accent-foreground: #F2EAD8;
+  --destructive: #2E1730;
+  --border: #1C1C24;
+  --input: #1C1C24;
+  --ring: #D6A43C;
+  --radius: 0.1875rem;
+  --amber: #D6A43C;
+  --amber-dim: #8C6A24;
+  --mystery: #6B3564;
+  --mystery-light: #B27FA8;
+  --surface-line: #1C1C24;
+  --type-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --type-body: var(--font-manrope), system-ui, sans-serif;
+  --type-label: var(--font-jetbrains-mono), 'SF Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-iris: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-veil: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 1.1s;
+  --duration-spotlight: 1.4s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(3rem, 9vw, 8rem);
+  --hero-title-leading: 1.02;
+  --hero-kicker-size: 0.72rem;
+  --spotlight-pool-amber: radial-gradient(circle at 50% 42%, rgba(214,164,60,0.32) 0%, rgba(140,106,36,0.10) 42%, rgba(9,9,12,0) 68%);
+  --spotlight-pool-plum: radial-gradient(circle at 50% 46%, rgba(107,53,100,0.30) 0%, rgba(46,23,48,0.10) 45%, rgba(9,9,12,0) 70%);
+  --spotlight-pool-linen: radial-gradient(circle at 50% 40%, rgba(242,234,216,0.14) 0%, rgba(199,188,163,0.05) 45%, rgba(9,9,12,0) 70%);
+  --spotlight-edge-vignette: radial-gradient(ellipse 130% 100% at 50% 50%, transparent 38%, #09090C 100%);
+  --button-primary-bg: #D6A43C;
+  --button-primary-fg: #09090C;
+  --button-primary-hover-bg: #F0CE85;
+  --button-primary-hover-fg: #09090C;
+  --button-ghost-border: #2A2A34;
+  --button-ghost-hover-border: #857D6D;
+}
