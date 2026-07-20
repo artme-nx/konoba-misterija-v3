@@ -1,4 +1,5 @@
 import { SpotlightSection } from "./spotlight-section";
+import { Photo } from "./photo";
 
 export function StorySection() {
   return (
@@ -13,19 +14,29 @@ export function StorySection() {
 
         <div data-spot-content className="flex flex-col gap-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
           <p>
-            Konoba Misterija okuplja ljubitelje mediteranske kuhinje i
-            izvornog okusa — svježe ulovljena riba, kvalitetno meso i
-            sezonski sastojci, pripremljeni jednostavno i bez nepotrebnih
-            ukrasa. Kuhinja drži jednu liniju: svježina prije svega, okus koji
-            ne treba objašnjenje.
+            Kuhinja Konobe Misterija je mediteranska i dalmatinska: brancin i
+            orada s roštilja, škampi i dagnje na buzaru, crni rižoto, brudet od
+            hobotnice i sipe, pašticada, ćevapi i plate za dvoje. Pripremljeno
+            jednostavno, bez nepotrebnih ukrasa.
           </p>
           <p>
-            Sama konoba nalazi se na mirnoj uličici pri kraju Starog grada —
-            malo podalje od gužve, dovoljno blizu da čujete more. Gosti je
-            redovito opisuju kao pravi skriveni dragulj: opuštena, domaća
-            atmosfera, ugodna terasa u vrtu i posluga koja radi brzo, a ipak
-            djeluje kao da nikamo ne žuri.
+            Sama konoba je na adresi Ul. Špire Brusine 8, u pješačkoj zoni
+            zadarskog Starog grada — Narodni trg je stotinjak metara dalje, a
+            do morskih orgulja i Pozdrava suncu ima desetak minuta hoda. Vrata
+            se otvaraju u devet ujutro, pa se ovdje jednako svrati na marendu
+            kao i na večeru.
           </p>
+        </div>
+
+        <div data-spot-content className="md:col-span-2">
+          <Photo
+            src="/img/konoba-misterija-terasa-pergola.webp"
+            alt="Dvorište Konobe Misterija danju — drvena pergola, duge klupe i stablo u sredini terase"
+            width={1200}
+            height={900}
+            sizes="(min-width: 1024px) 62rem, 92vw"
+            className="w-full"
+          />
         </div>
       </div>
     </SpotlightSection>

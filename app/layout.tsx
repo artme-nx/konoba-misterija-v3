@@ -23,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Konoba Misterija — Zadar, Stari grad",
   description:
-    "Konoba Misterija, Ul. Špire Brusine 8, Zadar. Skrivena u srcu Starog grada — mediteranska i dalmatinska kuhinja, riba s roštilja, vrt-terasa u sjeni kamenih zidina. Rezervacije: +385 91 135 5647.",
+    "Konoba Misterija, Ul. Špire Brusine 8, Zadar. U pješačkoj zoni Starog grada — mediteranska i dalmatinska kuhinja, riba i meso s roštilja, dvorište pod pergolom. Svaki dan 09:00–23:00. Rezervacije: +385 91 135 5647.",
 };
 
 export default function RootLayout({

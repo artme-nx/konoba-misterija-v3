@@ -1,15 +1,20 @@
 import { Star } from "lucide-react";
 import { SpotlightSection } from "./spotlight-section";
 
+/**
+ * Only figures that exist on a named public listing. The site previously
+ * carried three "paraphrased" guest quotes — no such reviews were verifiable
+ * on any source, so they are gone rather than reworded.
+ */
 const STATS = [
-  { source: "Google", score: "4.3", count: "600+ recenzija" },
-  { source: "TripAdvisor", score: "4.3", count: "280+ recenzija" },
+  { source: "Google", score: "4,3", count: "661 recenzija" },
+  { source: "TripAdvisor", score: "4,3", count: "281 recenzija" },
 ];
 
-const VOICES = [
-  "Prekrasna terasa u vrtu, ugodno i opuštajuće.",
-  "Ljubazna i profesionalna posluga.",
-  "Jedna od najboljih večera u Starom gradu Zadra.",
+const FACTS = [
+  { label: "Rang na TripAdvisoru", value: "#50 od 310 restorana u Zadru" },
+  { label: "Cijena po osobi", value: "okvirno 15–35 €" },
+  { label: "Radno vrijeme", value: "svaki dan 09:00 – 23:00" },
 ];
 
 export function ReviewsSection() {
@@ -38,20 +43,23 @@ export function ReviewsSection() {
           </div>
         </div>
 
-        <div className="mt-14 grid gap-5 sm:grid-cols-3">
-          {VOICES.map((quote) => (
-            <blockquote
-              key={quote}
+        <dl className="mt-14 grid gap-5 sm:grid-cols-3">
+          {FACTS.map((fact) => (
+            <div
+              key={fact.label}
               data-spot-content
-              className="rounded-[var(--radius)] border border-border bg-card/60 p-7 font-display text-xl italic leading-snug tracking-[var(--tracking-display)] text-foreground"
+              className="rounded-[var(--radius)] border border-border bg-card/60 p-7"
             >
-              „{quote}“
-            </blockquote>
+              <dt className="text-label text-muted-foreground">{fact.label}</dt>
+              <dd className="font-display mt-3 text-2xl leading-snug tracking-[var(--tracking-display)] text-foreground">
+                {fact.value}
+              </dd>
+            </div>
           ))}
-        </div>
+        </dl>
 
         <p data-spot-content className="mt-8 text-xs leading-relaxed text-muted-foreground">
-          Parafraze utisaka gostiju s Googlea i TripAdvisora, srpanj 2026.
+          Ocjene i rang s Googlea i TripAdvisora, srpanj 2026.
         </p>
       </div>
     </SpotlightSection>

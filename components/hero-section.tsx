@@ -1,6 +1,7 @@
 import { ArrowRight, MapPin, Phone, UtensilsCrossed } from "lucide-react";
 import { SpotlightSection } from "./spotlight-section";
 import { CursorGlow } from "./cursor-glow";
+import { Photo } from "./photo";
 
 export function HeroSection() {
   return (
@@ -32,10 +33,10 @@ export function HeroSection() {
           data-spot-content
           className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground"
         >
-          Ime čuva tajnu. Ulica isto — konoba se krije na mirnom kutku Starog
-          grada, uz kamene zidine, do kojeg ne dolazite slučajno. Riba i meso s
-          roštilja, crni rižot i večeri na terasi u vrtu, otkriveni krug po
-          krug svjetla.
+          Ime čuva tajnu. Ulica isto — konoba se krije u pješačkoj zoni Starog
+          grada, u dvorištu do kojeg ne dolazite slučajno. Riba i meso s
+          roštilja, crni rižoto i večeri za dugim stolovima pod pergolom,
+          otkriveni krug po krug svjetla.
         </p>
 
         <div data-spot-content className="mt-10 flex flex-wrap items-center justify-center gap-4">
@@ -55,14 +56,25 @@ export function HeroSection() {
             <ArrowRight className="size-3.5 opacity-60" aria-hidden />
           </a>
         </div>
+        <div data-spot-content className="w-full">
+          <Photo
+            src="/img/konoba-misterija-terasa-vecer.webp"
+            alt="Vrtna terasa Konobe Misterija navečer — drvena pergola, duge klupe i lampioni"
+            width={1400}
+            height={933}
+            priority
+            sizes="(min-width: 1024px) 62rem, 92vw"
+            className="mt-16 w-full"
+          />
+        </div>
       </div>
 
       <div
         data-spot-content
-        className="text-label mx-4 mt-20 flex items-center justify-between gap-4 border-t border-border pt-5 text-muted-foreground sm:mx-8 md:mx-12"
+        className="text-label mx-4 mt-16 flex items-center justify-between gap-4 border-t border-border pt-5 text-muted-foreground sm:mx-8 md:mx-12"
       >
         <span>Otvoreno svaki dan</span>
-        <span className="text-amber-dim">09:00 – 23:30</span>
+        <span className="text-amber-dim">09:00 – 23:00</span>
         <span className="hidden sm:inline">Stari grad, Zadar</span>
       </div>
     </SpotlightSection>

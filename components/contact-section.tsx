@@ -1,5 +1,6 @@
 import { MapPin, Phone, Mail, Clock, AtSign, ExternalLink } from "lucide-react";
 import { SpotlightSection } from "./spotlight-section";
+import { Photo } from "./photo";
 
 export function ContactSection() {
   return (
@@ -8,11 +9,13 @@ export function ContactSection() {
         <div data-spot-content>
           <p className="text-label text-mystery-light">Pronađite nas</p>
           <h2 className="font-display mt-4 text-4xl leading-[1.05] tracking-[var(--tracking-display)] text-balance sm:text-5xl">
-            Mala uličica pri kraju Starog grada.
+            U pješačkoj zoni Starog grada.
           </h2>
           <p className="mt-5 max-w-md text-base leading-relaxed text-muted-foreground">
-            Ako se izgubite, pitajte lokalce — svi znaju put do konobe koja
-            čuva svoju tajnu iza kamenih zidina.
+            Trg 4 kantuna je nekoliko koraka dalje, Narodni trg oko 110 metara,
+            a Trg pet bunara i Kopnena vrata oko 180. Do morskih orgulja i
+            Pozdrava suncu treba desetak minuta hoda. Najbliže veće parkiralište
+            je Poljana Plankit, oko 400 metara od konobe.
           </p>
           <a
             href="https://www.google.com/maps/search/?api=1&query=Konoba+Misterija%2C+Ul.+%C5%A0pire+Brusine+8%2C+Zadar"
@@ -23,6 +26,29 @@ export function ContactSection() {
             Otvori u Google Mapsu
             <ExternalLink className="size-3.5 opacity-60" aria-hidden />
           </a>
+
+          <div data-spot-content className="mt-10">
+            <Photo
+              src="/img/zadar-trg-pet-bunara.webp"
+              alt="Trg pet bunara u Zadru, oko 180 metara od konobe"
+              width={1400}
+              height={933}
+              sizes="(min-width: 768px) 30rem, 92vw"
+              className="aspect-[3/2] w-full"
+            />
+            <p className="mt-2 text-xs text-muted-foreground">
+              Trg pet bunara, oko 180 m od konobe. Foto: Bernard Gagnon,{" "}
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Trg_pet_bunara_(Zadar)_01.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline transition-colors duration-(--duration-micro) hover:text-amber"
+              >
+                Wikimedia Commons
+              </a>
+              , CC BY-SA 4.0.
+            </p>
+          </div>
         </div>
 
         <dl data-spot-content className="flex flex-col gap-6 text-base">
@@ -62,7 +88,7 @@ export function ContactSection() {
             <Clock className="mt-0.5 size-5 shrink-0 text-mystery-light" aria-hidden />
             <div>
               <dt className="text-label text-muted-foreground">Radno vrijeme</dt>
-              <dd className="mt-1 text-foreground">Svaki dan, 09:00 – 23:30</dd>
+              <dd className="mt-1 text-foreground">Svaki dan, 09:00 – 23:00</dd>
             </div>
           </div>
 
